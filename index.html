@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Website Under Construction - 503</title>
+    <!-- Import Google Fonts (Poppins) -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800;900&display=swap" rel="stylesheet">
+    <!-- Import FontAwesome untuk Ikon Social Media & Menu -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        body {
+            background-color: #3b4b96; /* Warna biru sesuai gambar */
+            color: #ffffff;
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            position: relative;
+            overflow: hidden;
+            background-image: repeating-linear-gradient(
+                45deg,
+                rgba(0, 0, 0, 0.02) 0px,
+                rgba(0, 0, 0, 0.02) 10px,
+                transparent 10px,
+                transparent 20px
+            ); /* Efek garis miring transparan di background */
+        }
+
+        /* Hamburger Menu di kiri atas */
+        .menu-icon {
+            position: absolute;
+            top: 40px;
+            left: 50px;
+            font-size: 24px;
+            cursor: pointer;
+        }
+
+        /* Konten Utama */
+        .main-content {
+            flex-grow: 1;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 0 20px;
+            margin-top: 50px;
+        }
+
+        .subtitle {
+            font-size: 14px;
+            font-weight: 600;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            margin-bottom: -10px;
+        }
+
+        .title {
+            font-size: 80px;
+            font-weight: 800;
+            text-transform: lowercase;
+            margin-bottom: 0px;
+        }
+
+        /* Styling untuk teks 503 */
+        .error-code {
+            font-size: 180px;
+            font-weight: 900;
+            line-height: 1;
+            margin: 10px 0 20px 0;
+            color: #ffffff;
+            text-shadow: 8px 8px 0px rgba(0, 0, 0, 0.1); /* Efek bayangan / depth */
+            animation: float 3s ease-in-out infinite;
+        }
+
+        .error-code span {
+            color: #f26822; /* Warna oranye untuk angka tengah agar lebih menarik */
+        }
+
+        /* Animasi melayang tipis */
+        @keyframes float {
+            0% { transform: translateY(0px); }
+            50% { transform: translateY(-10px); }
+            100% { transform: translateY(0px); }
+        }
+
+        .description {
+            max-width: 600px;
+            font-size: 12px;
+            line-height: 1.8;
+            margin-bottom: 30px;
+            color: #d1d5eb;
+        }
+
+        .description strong {
+            color: #ffffff;
+        }
+
+        .btn-send {
+            background-color: #f26822; /* Warna oranye */
+            color: white;
+            border: none;
+            padding: 10px 30px;
+            font-size: 14px;
+            font-weight: 600;
+            cursor: pointer;
+            border-radius: 4px;
+            transition: background-color 0.3s ease;
+        }
+
+        .btn-send:hover {
+            background-color: #d95616;
+        }
+
+        /* Footer / Social Media */
+        .footer {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 15px;
+            padding-bottom: 40px;
+        }
+
+        .follow-text {
+            font-size: 12px;
+            font-weight: 600;
+            letter-spacing: 2px;
+            margin-right: 10px;
+        }
+
+        .footer a {
+            color: #ffffff;
+            font-size: 16px;
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+
+        .footer a:hover {
+            color: #f26822;
+        }
+
+        /* Responsif untuk layar kecil */
+        @media (max-width: 768px) {
+            .title {
+                font-size: 48px;
+            }
+            .error-code {
+                font-size: 120px;
+            }
+            .menu-icon {
+                top: 20px;
+                left: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+
+
+    <!-- Konten Tengah -->
+    <div class="main-content">
+        <p class="subtitle">This website is under</p>
+        <h1 class="title">construction</h1>
+
+        <!-- Teks 503 menggantikan gambar -->
+        <div class="error-code">
+            5<span>0</span>3
+        </div>
+
+        <p class="description">
+            We are creating the best <strong> experience </strong> for you
+        </p>
+    </div>
+
+</body>
+</html>
